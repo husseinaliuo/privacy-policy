@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Medics / AlSeha - سياسة الخصوصية والشروط</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Tahoma', system-ui, -apple-system, sans-serif;
+            background: linear-gradient(145deg, #f0f9ff 0%, #e6f0fa 100%);
+            color: #1a2c3e;
+            line-height: 1.5;
+            padding: 1.5rem;
+            min-height: 100vh;
+        }
+
+        /* container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: rgba(255,255,255,0.96);
+            border-radius: 2rem;
+            box-shadow: 0 25px 45px -12px rgba(0,0,0,0.2);
+            overflow: hidden;
+            backdrop-filter: blur(0px);
+        }
+
+        /* header */
+        .header {
+            background: #0b4f6c;
+            padding: 1.5rem 2rem;
+            text-align: center;
+            border-bottom: 5px solid #2bcbba;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: white;
+            letter-spacing: -0.5px;
+        }
+
+        .logo span {
+            color: #2bcbba;
+        }
+
+        .sub {
+            color: #cbd5e6;
+            margin-top: 0.4rem;
+            font-size: 0.9rem;
+        }
+
+        /* tabs */
+        .tabs {
+            display: flex;
+            flex-wrap: wrap;
+            background: #f8fafc;
+            border-bottom: 1px solid #dee4ec;
+            gap: 0.25rem;
+            padding: 0 1rem;
+        }
+
+        .tab-btn {
+            background: transparent;
+            border: none;
+            padding: 1rem 1.8rem;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            color: #2c5f7a;
+            border-radius: 1rem 1rem 0 0;
+            font-family: inherit;
+        }
+
+        .tab-btn:hover {
+            background: #e2edf7;
+            color: #0b4f6c;
+        }
+
+        .tab-btn.active {
+            background: white;
+            color: #0b4f6c;
+            border-bottom: 3px solid #2bcbba;
+            margin-bottom: -1px;
+        }
+
+        /* content area */
+        .content-pane {
+            display: none;
+            padding: 2rem 2rem 2.5rem;
+            background: white;
+            animation: fade 0.25s ease;
+        }
+
+        .content-pane.active-pane {
+            display: block;
+        }
+
+        @keyframes fade {
+            from { opacity: 0; transform: translateY(8px);}
+            to { opacity: 1; transform: translateY(0);}
+        }
+
+        /* typography & cards inside */
+        h1, h2, h3 {
+            color: #0b4f6c;
+            margin-top: 1.4rem;
+            margin-bottom: 0.8rem;
+            font-weight: 600;
+        }
+
+        h1 { font-size: 1.8rem; margin-top: 0; border-right: 5px solid #2bcbba; padding-right: 1rem; }
+        h2 { font-size: 1.4rem; border-bottom: 1px solid #dce5ef; padding-bottom: 0.3rem; }
+        h3 { font-size: 1.2rem; margin-top: 1rem;}
+
+        p, li {
+            color: #2c3f4f;
+            margin-bottom: 0.7rem;
+        }
+
+        ul, ol {
+            margin: 0.8rem 1.5rem 1rem 0;
+        }
+
+        li {
+            margin-bottom: 0.4rem;
+        }
+
+        .badge-date {
+            background: #eef2f8;
+            padding: 0.3rem 0.8rem;
+            border-radius: 40px;
+            font-size: 0.8rem;
+            display: inline-block;
+            margin-bottom: 1.2rem;
+            color: #2c5f7a;
+        }
+
+        .highlight {
+            background: #e0f7f0;
+            padding: 0.2rem 0.4rem;
+            border-radius: 8px;
+            font-weight: 500;
+        }
+
+        .contact-block {
+            background: #f1f9fe;
+            border-radius: 1rem;
+            padding: 1.2rem;
+            margin-top: 1.5rem;
+            border: 1px solid #cbe4f0;
+        }
+
+        hr {
+            margin: 1.5rem 0;
+            border: none;
+            height: 1px;
+            background: linear-gradient(to left, #cbdde9, transparent);
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.2rem;
+            background: #f7fafd;
+            font-size: 0.8rem;
+            color: #6b8aa3;
+            border-top: 1px solid #e2edf5;
+        }
+
+        @media (max-width: 680px) {
+            body {
+                padding: 0.8rem;
+            }
+            .tabs {
+                padding: 0 0.5rem;
+            }
+            .tab-btn {
+                padding: 0.7rem 1rem;
+                font-size: 0.85rem;
+            }
+            .content-pane {
+                padding: 1.5rem;
+            }
+            h1 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <div class="logo">Medics / <span>AlSeha</span></div>
+        <div class="sub">منصتك الصحية الموثوقة | الشفافية وحماية البيانات</div>
+    </div>
+
+    <div class="tabs">
+        <button class="tab-btn active" data-tab="privacy">سياسة الخصوصية</button>
+        <button class="tab-btn" data-tab="terms">الشروط والأحكام</button>
+        <button class="tab-btn" data-tab="deletion">سياسة حذف الحساب</button>
+    </div>
+
+    <!-- قسم سياسة الخصوصية (عربي فقط، تنظيف كامل) -->
+    <div id="privacy" class="content-pane active-pane">
+        <div class="badge-date">آخر تحديث: 15 مايو 2026</div>
+        <h1>سياسة الخصوصية – Medics / AlSeha</h1>
+        <p>مرحبًا بك في تطبيق Medics / AlSeha ("نحن" أو "التطبيق"). توضح سياسة الخصوصية هذه كيفية جمع واستخدام وتخزين وحماية معلوماتك عند استخدام تطبيق الهاتف المحمول والخدمات المرتبطة به. باستخدام التطبيق، فإنك توافق على سياسة الخصوصية هذه.</p>
+
+        <h2>1. المعلومات التي نقوم بجمعها</h2>
+        <h3>1.1 المعلومات الشخصية</h3>
+        <ul>
+            <li>الاسم الكامل</li>
+            <li>رقم الهاتف</li>
+            <li>البريد الإلكتروني (إن تم توفيره)</li>
+            <li>الصورة الشخصية</li>
+            <li>نوع الحساب (مريض، طبيب، صيدلية، عيادة، مندوب توصيل)</li>
+        </ul>
+        <h3>1.2 المعلومات الطبية والصحية</h3>
+        <ul>
+            <li>سجل المواعيد والوصفات الطبية والطلبات الصيدلانية</li>
+            <li>الملفات الطبية المرفوعة وصور الوصفات والمستندات</li>
+            <li>بيانات الأطباء والعيادات والصيدليات – يتم استخدامها فقط لتقديم الخدمات الطبية داخل التطبيق.</li>
+        </ul>
+        <h3>1.3 معلومات الموقع</h3>
+        <ul>
+            <li>الموقع التقريبي / الدقيق عبر GPS (بعد موافقتك). يستخدم لعرض العيادات والصيدليات على الخريطة وتحديد أقرب الخدمات الطبية. يمكنك تعطيل الإذن من إعدادات جهازك.</li>
+        </ul>
+        <h3>1.4 الملفات والمحتوى المرفوع</h3>
+        <ul>
+            <li>صور الحسابات الشخصية، شعارات الصيدليات أو العيادات، ملفات طبية، صور وصفات طبية، صور منتجات أو أدوية. يتم تخزين الملفات بشكل آمن باستخدام خدمات سحابية.</li>
+        </ul>
+        <h3>1.5 معلومات الجهاز والاستخدام</h3>
+        <ul>
+            <li>نوع الجهاز، نظام التشغيل، إصدار التطبيق، سجلات الأعطال، عنوان IP، معرفات الجهاز. تُستخدم لتحسين الأداء والاستقرار والأمان.</li>
+        </ul>
+
+        <h2>2. كيفية استخدام المعلومات</h2>
+        <ul>
+            <li>إنشاء وإدارة الحسابات، تسجيل الدخول والتحقق من المستخدم.</li>
+            <li>حجز المواعيد الطبية وإدارة الطلبات الصيدلانية وعرض مقدمي الخدمات الصحية.</li>
+            <li>تحسين تجربة المستخدم، منع الاحتيال أو إساءة الاستخدام.</li>
+            <li>إرسال التنبيهات والإشعارات والرد على طلبات الدعم الفني.</li>
+        </ul>
+        <p><strong>نحن لا نقوم ببيع بيانات المستخدمين.</strong></p>
+
+        <h2>3. مشاركة البيانات</h2>
+        <p>قد تتم مشاركة البيانات فقط عند الحاجة مع مزودي الخدمات الخارجيين (Supabase، استضافة سحابية، خدمات الإشعارات) وجميعهم ملزمون بحماية البيانات. كما قد تتم مشاركة البيانات الضرورية بين المرضى والأطباء أو الصيدليات فقط لتقديم الخدمة المطلوبة، أو عند الالتزام بالمتطلبات القانونية.</p>
+
+        <h2>4. حماية البيانات</h2>
+        <p>نطبق إجراءات أمنية تشمل تشفير الاتصال عبر HTTPS، أنظمة تسجيل دخول آمنة، صلاحيات وصول محدودة، وقواعد بيانات سحابية محمية. رغم ذلك، لا يوجد نظام آمن 100٪ عبر الإنترنت.</p>
+
+        <h2>5. الاحتفاظ بالبيانات</h2>
+        <p>نحتفظ بالبيانات طالما كانت ضرورية لتشغيل الخدمات، الامتثال للمتطلبات القانونية، وحل النزاعات والدعم الفني.</p>
+
+        <h2>6. حقوق المستخدم</h2>
+        <p>يمكن للمستخدم طلب الوصول إلى بياناته، تعديل البيانات، حذف الحساب، حذف الملفات المرفوعة، وسحب الصلاحيات عبر البريد الإلكتروني: <strong class="highlight">support@alseha.iq</strong></p>
+
+        <h2>7. حذف الحساب</h2>
+        <p>يمكن للمستخدم طلب حذف الحساب والبيانات المرتبطة به عبر التواصل مع الدعم الفني. قد نحتفظ ببعض البيانات إذا كان ذلك مطلوبًا قانونيًا.</p>
+
+        <h2>8. خصوصية الأطفال</h2>
+        <p>التطبيق غير مخصص للأطفال دون 13 عامًا، ولا نقوم عن قصد بجمع بيانات شخصية للأطفال.</p>
+
+        <h2>9. التغييرات على السياسة</h2>
+        <p>قد نقوم بتحديث سياسة الخصوصية مستقبلًا، وسيتم تحديث تاريخ "آخر تحديث" عند إجراء أي تعديل.</p>
+
+        <div class="contact-block">
+            <strong>للتواصل والاستفسارات:</strong><br>
+            📧 support@alseha.iq<br>
+            🌐 https://alseha.iq<br>
+            📄 سياسة الخصوصية: https://alseha.iq/privacy
+        </div>
+    </div>
+
+    <!-- قسم الشروط والأحكام (عربي فقط) -->
+    <div id="terms" class="content-pane">
+        <div class="badge-date">آخر تحديث: 15 مايو 2026</div>
+        <h1>الشروط والأحكام – Medics / AlSeha</h1>
+        <p>مرحبًا بك في تطبيق Medics / AlSeha. باستخدامك لهذا التطبيق، فإنك توافق على الالتزام بهذه الشروط والأحكام. إذا كنت لا توافق، يرجى عدم استخدام التطبيق.</p>
+
+        <h2>1. استخدام التطبيق</h2>
+        <p>يوفر التطبيق خدمات صحية رقمية تشمل: حجز المواعيد الطبية، إدارة العيادات، خدمات الصيدليات، الطلبات الصيدلانية، وإدارة الملفات الطبية. يجب استخدام التطبيق بشكل قانوني ومشروع فقط.</p>
+
+        <h2>2. الحسابات</h2>
+        <p>المستخدم مسؤول عن صحة المعلومات المقدمة، سرية بيانات تسجيل الدخول، وأي نشاط يتم من خلال حسابه. يحق لنا تعليق أو إيقاف الحسابات المخالفة.</p>
+
+        <h2>3. المسؤولية الطبية</h2>
+        <p>التطبيق منصة تقنية لتسهيل الوصول للخدمات الصحية. لا يُعتبر التطبيق بديلاً عن الاستشارة الطبية المباشرة أو الطوارئ الطبية. القرارات الطبية تقع على مسؤولية الطبيب أو الجهة الطبية المعنية.</p>
+
+        <h2>4. السلوك المحظور</h2>
+        <ul>
+            <li>إساءة استخدام التطبيق أو محاولة اختراق النظام.</li>
+            <li>انتحال الهوية، نشر محتوى غير قانوني أو مضلل، رفع ملفات ضارة.</li>
+        </ul>
+
+        <h2>5. الملكية الفكرية</h2>
+        <p>جميع الحقوق المتعلقة بالتطبيق، التصميم، الشعار، والمحتوى مملوكة لـ Medics / AlSeha. لا يجوز النسخ أو إعادة الاستخدام دون إذن.</p>
+
+        <h2>6. إنهاء الخدمة</h2>
+        <p>نحتفظ بالحق في تعليق الحساب، حذف المحتوى المخالف، وإيقاف الخدمة مؤقتًا أو دائمًا.</p>
+
+        <h2>7. حدود المسؤولية</h2>
+        <p>لا نتحمل المسؤولية عن أخطاء المستخدمين، قرارات الأطباء، تأخر الطلبات أو المواعيد، أو الأعطال الناتجة عن الإنترنت أو الأجهزة.</p>
+
+        <h2>8. التعديلات</h2>
+        <p>قد نقوم بتعديل هذه الشروط في أي وقت. استمرارك باستخدام التطبيق يعني قبول التعديلات.</p>
+
+        <div class="contact-block">
+            <strong>للتواصل:</strong> support@alseha.iq – https://alseha.iq
+        </div>
+    </div>
+
+    <!-- قسم سياسة حذف الحساب (عربي فقط) -->
+    <div id="deletion" class="content-pane">
+        <div class="badge-date">سارية منذ مايو 2026</div>
+        <h1>سياسة حذف الحساب – Medics / AlSeha</h1>
+        <p>يمكن للمستخدم طلب حذف الحساب والبيانات المرتبطة به من خلال:</p>
+        <ul>
+            <li>إرسال طلب إلى البريد الإلكتروني: <strong class="highlight">support@alseha.iq</strong></li>
+            <li>أو عبر إعدادات التطبيق (إذا كانت متوفرة).</li>
+        </ul>
+        <h2>عند طلب الحذف:</h2>
+        <ul>
+            <li>سيتم حذف الحساب نهائياً.</li>
+            <li>إزالة البيانات الشخصية والملفات المرفوعة المرتبطة بالحساب.</li>
+        </ul>
+        <p>قد يتم الاحتفاظ ببعض السجلات عند الحاجة القانونية أو التشغيلية (مثل سجلات المعاملات لفترة محددة).</p>
+        <p><strong>مدة معالجة الطلب:</strong> حتى 7 أيام عمل.</p>
+        <div class="contact-block">
+            📬 لطلب الحذف أو الاستفسار: support@alseha.iq<br>
+            🌐 https://alseha.iq/delete-account
+        </div>
+        <hr>
+        <p style="font-size:0.85rem">ملاحظة: يمكنك أيضاً حذف بياناتك جزئياً عبر الإعدادات داخل التطبيق. نحن نلتزم بحماية خصوصيتك.</p>
+    </div>
+
+    <footer>
+        © 2026 Medics / AlSeha – جميع الحقوق محفوظة | منصة رعاية صحية رقمية
+    </footer>
+</div>
+
+<script>
+    // تنظيف كامل للتبويبات وعرض المحتوى بناءً على الضغط
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const panes = {
+        privacy: document.getElementById('privacy'),
+        terms: document.getElementById('terms'),
+        deletion: document.getElementById('deletion')
+    };
+
+    function activateTab(tabId) {
+        // إخفاء كل الأقسام
+        Object.values(panes).forEach(pane => {
+            if (pane) pane.classList.remove('active-pane');
+        });
+        // إظهار المطلوب
+        if (panes[tabId]) {
+            panes[tabId].classList.add('active-pane');
+        }
+        // تحديث نشاط الأزرار
+        tabBtns.forEach(btn => {
+            const btnTab = btn.getAttribute('data-tab');
+            if (btnTab === tabId) {
+                btn.classList.add('active');
+            } else {
+                btn.classList.remove('active');
+            }
+        });
+    }
+
+    tabBtns.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            const tabId = btn.getAttribute('data-tab');
+            if (tabId === 'privacy') activateTab('privacy');
+            else if (tabId === 'terms') activateTab('terms');
+            else if (tabId === 'deletion') activateTab('deletion');
+        });
+    });
+
+    // للتأكد من الصفحة الافتراضية: privacy نشط بالفعل
+    // في حال أي رابط داخلي تجاوز
+    if (window.location.hash) {
+        const hash = window.location.hash.substring(1);
+        if (hash === 'privacy' || hash === 'terms' || hash === 'deletion') {
+            activateTab(hash);
+        }
+    }
+</script>
+</body>
+</html>
